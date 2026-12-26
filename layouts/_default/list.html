@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ $pages := .Pages }}
+{{ if .IsHome }}{{ $pages = site.RegularPages }}{{ end }}
+{{ if .IsHome }}
+<section class="intro"><p>{{ site.Params.description }}</p></section>
+{{ else }}
+<h1 class="list-title">{{ .Title }}</h1>
+{{ end }}
+<ul class="post-list">
+  {{ range $pages }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <time>{{ .Date.Format "2006-01-02" }}</time>
+  </li>
+  {{ else }}
+  <li class="empty">暂时还没有文章</li>
+  {{ end }}
+</ul>
+{{ end }}
