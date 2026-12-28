@@ -28,6 +28,35 @@ author: 志哥哥
 
 两个数字值得记住：这一版 ECI 拟合了 60 个 benchmark、报告了 292 个模型的分数，快照是 2026-12-21 的 refit。也正因为「每加入新结果就重估」，ECI 分数和「点/年」都不能跨快照直接比较——下面所有数字，都锚定在 2026 年 12 月 21 日这一天。
 
+<figure class="eci-flow">
+<svg viewBox="0 0 700 376" width="100%" role="img" aria-label="Epoch ECI 测量链路示意图：原始分数、IRT 拟合、ECI 标尺、折算成落后月数" xmlns="http://www.w3.org/2000/svg">
+  <g fill="var(--code-bg)" stroke="var(--border)" stroke-width="1.2">
+    <rect x="20" y="12" width="660" height="68" rx="8"/>
+    <rect x="20" y="104" width="660" height="68" rx="8"/>
+    <rect x="20" y="196" width="660" height="68" rx="8"/>
+    <rect x="20" y="288" width="660" height="68" rx="8"/>
+  </g>
+  <g fill="var(--muted)">
+    <polygon points="350,82 342,94 358,94"/>
+    <polygon points="350,174 342,186 358,186"/>
+    <polygon points="350,266 342,278 358,278"/>
+  </g>
+  <g fill="var(--fg)" font-size="15" font-weight="600">
+    <text x="40" y="40">① 原始分数</text>
+    <text x="40" y="132">② IRT 拟合（PyMC / NUTS）</text>
+    <text x="40" y="224">③ ECI 标尺（锚点映射）</text>
+    <text x="40" y="316">④ 折算成「落后多少个月」</text>
+  </g>
+  <g fill="var(--muted)" font-size="13">
+    <text x="40" y="63">60 个 benchmark 原始分 → 归一化（猜 = 0、满分 = 1），低于 0.05 与高于 0.95 删失</text>
+    <text x="40" y="155">能力 C × 难度 D × 斜率 α → C = D 时预计 50%；需 ≥4 个 benchmark 落在 0.05–0.95</text>
+    <text x="40" y="247">Claude 3.5 Sonnet = 130、GPT-5 = 150；2026-12-21 refit，60 benchmark / 292 个模型</text>
+    <text x="40" y="339">前沿 17.2 点/年 vs 40B 以下 13.5 点/年 → 平均滞后 11.2 月，当下差距 6.3 → 16.2 月</text>
+  </g>
+</svg>
+<figcaption>图 1：Epoch 的测量链路——从 60 个 benchmark 的原始分数，一路折算成「落后多少个月」。数据口径：2026-12-21 refit。</figcaption>
+</figure>
+
 ## 二、「11 个月」不是当下的差距
 
 现在可以拆那个头条数字了。Epoch 说的「约 11 个月」，精确值是 11.2 个月（90% 置信区间 9.8–12.2）。但它是这么算出来的：把自 2024 年 1 月以来创过纪录的模型分成两组——全体前沿模型、参数小于 40B 的开放权重模型——分别拟合两条 ECI 趋势线，然后对 2024-01 之后的每一天，问「小模型这条趋势线，要晚多少个月才能达到前沿趋势线当天的水平」，最后取平均。
