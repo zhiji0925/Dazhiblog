@@ -10,8 +10,6 @@ tags:
 author: 志哥哥
 ---
 
-# 小开源模型只落后前沿 11 个月？先看懂 ECI 怎么算，再谈笔记本能不能跑
-
 如果有一台 48GB 内存的 MacBook Pro，你就能在本地跑一个只落后 OpenAI、Anthropic 前沿模型「约 11 个月」的开源模型——这是 Epoch AI 在 2026 年 12 月 22 日发布的 Data Insight《Laptop-sized open models match frontier 11 months later》给出的结论。消息传上 Hacker News，当天就冲到 1182 分、467 条评论，吵的几乎全是同一个问题：这个「11 个月」到底靠不靠谱？
 
 我不想重复那场争论，只想把两件事讲透：第一，这个数字是怎么测出来的——它背后是一套叫 ECI（Epoch Capabilities Index）的测量方法，不搞懂它，围绕「11 个月」的所有讨论都悬在半空；第二，「笔记本能跑」这五个字背后，藏着多少连原文自己都写进 Assumptions 里的限定。
