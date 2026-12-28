@@ -7,7 +7,7 @@ timeZone = "Asia/Shanghai"
 
 [params]
   description = "技术研究与写作流水线产出的文章"
-  author = "志哥哥"
+  author = "BigZhi"
 
 [taxonomies]
   tag = "tags"

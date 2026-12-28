@@ -7,7 +7,7 @@ tags:
   - 本地推理
   - 大模型
   - 能力测量
-author: 志哥哥
+author: BigZhi
 ---
 
 如果有一台 48GB 内存的 MacBook Pro，你就能在本地跑一个只落后 OpenAI、Anthropic 前沿模型「约 11 个月」的开源模型——这是 Epoch AI 在 2026 年 12 月 22 日发布的 Data Insight《Laptop-sized open models match frontier 11 months later》给出的结论。消息传上 Hacker News，当天就冲到 1182 分、467 条评论，吵的几乎全是同一个问题：这个「11 个月」到底靠不靠谱？
