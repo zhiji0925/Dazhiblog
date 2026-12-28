@@ -132,14 +132,11 @@ main { padding: 32px 0 56px; }
 
 .post-content pre code { background: none; padding: 0; }
 
+.table-wrap { margin: 24px 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .post-content table {
   border-collapse: collapse;
-  margin: 24px 0;
+  width: 100%;
   font-size: 0.94rem;
-  display: block;
-  width: fit-content;
-  max-width: 100%;
-  overflow-x: auto;
 }
 .post-content thead th {
   background: var(--code-bg);
