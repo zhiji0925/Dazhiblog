@@ -1,6 +1,6 @@
 # Dazhiblog
 
-志哥哥的技术博客：**GitHub Pages + Hugo**，上线地址 https://zhiji0925.github.io/Dazhiblog/
+BigZhi 的技术博客：**GitHub Pages + Hugo**，上线地址 https://zhiji0925.github.io/Dazhiblog/
 
 ## 写文章
 
@@ -11,7 +11,7 @@
 title: "文章标题"
 date: 2026-12-27T10:00:00+08:00
 tags: ["标签一", "标签二"]
-author: "志哥哥"
+author: "BigZhi"
 ---
 ```
 
